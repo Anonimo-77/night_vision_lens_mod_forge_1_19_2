@@ -1,0 +1,76 @@
+{
+  "mod_elements": [
+    {
+      "name": "NightVisionLensItemInInventoryTick",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "night_vision_lens_item_in_inventory_tick",
+      "metadata": {
+        "files": [
+          "src/main/java/net/anonimo77/nightvision/procedures/NightVisionLensItemInInventoryTickProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ]
+      }
+    },
+    {
+      "name": "NightVisionLens",
+      "type": "item",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "night_vision_lens",
+      "metadata": {
+        "files": [
+          "src/main/java/net/anonimo77/nightvision/item/NightVisionLensItem.java",
+          "src/main/resources/assets/nightvision/models/item/night_vision_lens.json"
+        ]
+      }
+    },
+    {
+      "name": "NightVisionLensRecipe",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "night_vision_lens_recipe",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/nightvision/recipes/night_vision_lens_recipe.json"
+        ]
+      }
+    }
+  ],
+  "variable_elements": [],
+  "sound_elements": [],
+  "language_map": {
+    "en_us": {
+      "item.nightvision.night_vision_lens": "Night Vision Lens"
+    }
+  },
+  "foldersRoot": {
+    "name": "~",
+    "children": []
+  },
+  "workspaceSettings": {
+    "modid": "nightvision",
+    "modName": "nightvision",
+    "version": "1.0.0",
+    "author": "Manu, MCreator",
+    "websiteURL": "https://mcreator.net",
+    "license": "Academic Free License v3.0",
+    "disableForgeVersionCheck": true,
+    "serverSideOnly": false,
+    "requiredMods": [],
+    "dependencies": [],
+    "dependants": [],
+    "mcreatorDependencies": [],
+    "currentGenerator": "forge-1.19.2",
+    "modElementsPackage": "net.anonimo77.nightvision",
+    "lockBaseModFiles": false
+  },
+  "mcreatorVersion": 202300224119
+}
